@@ -1,6 +1,6 @@
 # Config Settings
 
-This plugin comes bundled with a singleton called `CameraActionManager` which mainly serves as a backend to handle various parts of the different nodes. It includes several different configuration options. These settings can be modified through code or through the `Remote` tab of the scene tree while your application is running.  
+This plugin comes bundled with an autoload/singleton called `CameraActionManager` which mainly serves as a backend to handle various parts of the different nodes. It includes several different configuration options. These settings can be modified through code or through the `Remote` tab of the scene tree while your application is running.  
 
 `config_show_active_cam`: This is a debugging tool, it will display the box and limits of the currently active camera while in game, super useful for testing and perfecting your cameras!
 
