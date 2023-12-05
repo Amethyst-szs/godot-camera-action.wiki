@@ -24,3 +24,30 @@ To use this node you'll need three important methods:
 `start_by_node_name(name: String)`: Start an action in the list by the name of the node, this is not case-sensitive  
   
 `end_active()`: Disable the switch and the currently active camera action inside it
+
+# Camera Action Sequence <a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/blob/main/addons/camera_action/icon/CameraActionSequencer.svg" align="right" height="160" width="160" ></a>
+*Inherits CameraActionSwitch*  
+
+Transition between different camera actions in a specific order, useful for animations and cutscenes. Uses the same CameraAction list system as CameraActionSwitch.  
+
+There are four different looping modes for how the sequence should behave when reaching the end, detailed below:
+ - **End:** the current action and become inactive until started again
+ - **Repeat:** Go back to the first action in the list and continue
+ - **Ping-pong Once:** Go through the list forward and backward, ending after one full cycle
+ - **Ping-pong:** Go through the list, bouncing back and fourth through the list
+  
+You can also set if this sequence should automatically start and if it should automatically progress through the sequence at a specific interval. (If interval is 0 it won't automatically progress, this is the default behavior)  
+
+To use this node in code you'll need a couple important methods:  
+  
+`sequence_start()`: Go to the first item in the sequence list and start it  
+  
+`sequence_step(step: int = 1)`: Progress through the sequence by step (step defaults to 1, only change this if you wanna skip elements in your sequence)  
+  
+`sequence_set(index: int)`: Skip to a specific index in the sequence and enable it  
+  
+`sequence_end()`: End and reset the sequence, disabling the current camera action in the sequence if there is one  
+  
+`sequence_pause()`: Stop the sequence but hold on to current index position, can be restarted using `sequence_resume()`  
+  
+`sequence_resume()`: Start the sequence from the last position it was in, meant to be used with `sequence_pause()`
