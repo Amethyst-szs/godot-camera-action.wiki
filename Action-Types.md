@@ -21,7 +21,7 @@ CameraActions all have transitions which can be found in the transition group in
 
 ## Debugging
   
-The last important section for the standard CameraAction is the debugging group. Here you can toggle the visibility of the camera and limits for this action, as well as if they should be visible in game. Generally speaking you won't need to modify these settings outside of hiding the overlay of where the camera will be to make editing your scene easier. To visualize camera actions in game, it is generally recommended to enable `config_show_active_cam` in the manager, more info in the CameraActionManager docs  
+The last important section for the standard CameraAction is the debugging group. Here you can toggle the visibility of the camera and limits for this action, as well as if they should be visible in game. Generally speaking you won't need to modify these settings outside of hiding the overlay of where the camera will be to make editing your scene easier. To visualize camera actions in game, it is generally recommended to enable `config_show_active_cam` in the manager, more info in the [CameraActionManager docs](https://github.com/Amethyst-szs/godot-camera-action/wiki/Manager-Singleton)  
   
 ## Methods
 There are only two important methods to remember for CameraAction:  
