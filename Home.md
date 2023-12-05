@@ -22,3 +22,4 @@ The backbone of this plugin is the new node, CameraAction! These serve as ways t
    - [Camera Area 2D](https://github.com/Amethyst-szs/godot-camera-action/wiki/Action-Triggers#camera-area-2d-)
    - [Camera Action Switch](https://github.com/Amethyst-szs/godot-camera-action/wiki/Action-Triggers#camera-action-switch-)
    - [Camera Action Sequence](https://github.com/Amethyst-szs/godot-camera-action/wiki/Action-Triggers#camera-action-sequence-)
+ - [Manager Singleton](https://github.com/Amethyst-szs/godot-camera-action/wiki/Manager-Singleton)
