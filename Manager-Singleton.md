@@ -4,7 +4,7 @@ This plugin comes bundled with a singleton called `CameraActionManager` which ma
 
 `config_show_active_cam`: This is a debugging tool, it will display the box and limits of the currently active camera while in game, super useful for testing and perfecting your cameras!
 
-`config_shake_strength`: This a float value from 0 to 1 applied as a factor to camera shake strength. It is highly recommended if you use the camera shake node to allow the player to modify this value and adjust the strength of camera shakes for themselves. Many people experience motion sickness or struggle with camera shake in general, accessibility is key!  
+`config_shake_strength`: This a float value from 0 to 1 applied as a factor to camera shake strength. It is highly recommended to allow the player to modify this value and adjust the strength of camera shakes for themselves. Many people experience motion sickness or struggle with camera shake in general, accessibility is key!  
   
 `config_update_mode`: This controls if the CameraActions update the Camera2D's parameters during the regular `_process()` or `_physics_process()` function. Make sure this works for your game and camera to prevent jittery movement.  
   
