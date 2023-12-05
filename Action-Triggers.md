@@ -6,7 +6,7 @@ There are various ways to control what camera action nodes are active in your sc
 
 This node functions almost identically to the standard Area2D node built-in to Godot, except it handles camera actions instead. You'll need to attach two nodes as children to a CameraArea2D, a CollisionShape2D/CollisionPolygon2D and a CameraAction. You can use any type of camera action with one of these areas.
   
-There are two additional parameters you can modify in this node, `filter` and `allow_any`. The filter is the specific node you're looking for collisions with. If you want to allow any node to collide with the area that has the correct collision layer, check the "Allow Any" box to permit this behavior. 
+There are two additional parameters you can modify in this node through the inspector, `filter` and `allow_any`. The filter is the specific node you're looking for collisions with. If you want to allow any node to collide with the area, check the "Allow Any" box to permit this behavior. 
 
 When a body that matches the filter (or any body if `allow_any` is enabled) enters the area, the CameraAction will be enabled automatically! When that body leaves the area, the action will be stopped. Standard priority rules apply, [more info here](https://github.com/Amethyst-szs/godot-camera-action/wiki/Action-Types#basics-and-priority-)  
 
