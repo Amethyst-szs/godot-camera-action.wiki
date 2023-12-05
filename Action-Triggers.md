@@ -1,12 +1,10 @@
 # Introduction
-There are various ways to control the active camera actions in your scene (including just writing your own code and calling `start()` and `end()` methods of the action nodes yourself!) but the plugin includes lots of different controllers and triggers to make your life as easy as possible!
+There are various ways to control what camera action nodes are active in your scene (including just writing your own code and calling the `start()` and `end()` methods on the action nodes yourself!) but the plugin includes lots of different controllers and triggers as well, each serving a different purpose.
 
 # Camera Area 2D <a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/blob/main/addons/camera_action/icon/CameraArea2D.svg" align="right" height="160" width="160" ></a>
 *Inherits Area2D*  
 
-This node functions just like a regular Area2D node built-in to Godot, except it handles camera actions instead!  
-  
-You'll need to attach two nodes as children to a CameraArea2D, a CollisionShape2D/CollisionPolygon2D and a CameraAction. You can use any type of camera action with one of these areas, and the collision node works exactly the same as a standard Area2D
+This node functions almost identically to the standard Area2D node built-in to Godot, except it handles camera actions instead. You'll need to attach two nodes as children to a CameraArea2D, a CollisionShape2D/CollisionPolygon2D and a CameraAction. You can use any type of camera action with one of these areas.
   
 There are two additional parameters you can modify in this node, `filter` and `allow_any`. The filter is the specific node you're looking for collisions with. If you want to allow any node to collide with the area that has the correct collision layer, check the "Allow Any" box to permit this behavior. 
 
