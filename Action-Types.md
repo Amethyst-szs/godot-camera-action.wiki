@@ -30,14 +30,48 @@ There are only two important methods to remember for CameraAction:
   
 `end()` which will disable your action and prevent it from applying to the camera
 
-# Camera Action Simple
-<a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/blob/main/addons/camera_action/icon/CameraActionSimple.svg" align="right" height="150" width="150" ></a>
+# Camera Action Simple <a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/blob/main/addons/camera_action/icon/CameraActionSimple.svg" align="right" height="160" width="160" ></a>
+*Inherits CameraAction*  
+  
 The most basic kind of CameraAction node that you can use on its own. Has no control over camera positioning, but can animate zoom, rotation, offset, and some optional overrides.  
   
 There's very little to note about the zoom and offset properties, but one note about the degrees/rotation property. You need to have "Ignore Rotation" on your Camera2D set to false so that the camera is actually allowed to rotate!  
   
 As for the optional overrides, these let you change the activeness and strength of the camera's position and rotation smoothing. By default, camera actions won't touch these values, but if you want you can change them for the specific action. Once this camera action ends, the position and rotation smoothing values will be restored to their original state before this action was triggered.
 
-# Camera Action Fixed
-<a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/blob/main/addons/camera_action/icon/CameraActionFixed.svg" align="right" height="150" width="150" ></a>
-Placeholder
+# Camera Action Fixed <a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/blob/main/addons/camera_action/icon/CameraActionFixed.svg" align="right" height="160" width="160" ></a>
+*Inherits CameraActionSimple -> CameraAction*  
+
+Extremely similar to Camera Action Simple, however it fixes the camera in a specific location determined by the position of this action node. If camera position smoothing is enabled and the camera is a child of your player actor, it will shuffle slightly to your players movement. This can look good, but if you wish to disable it, override the camera position smoothing in the Camera Action Simple settings and disable it.
+
+# Camera Action Follow <a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/blob/main/addons/camera_action/icon/CameraActionFollow.svg" align="right" height="160" width="160" ></a>
+*Inherits CameraActionSimple -> CameraAction*  
+
+The go-to camera action for when your camera should follow its parent like the normal Godot behavior! It is highly recommended to use one of these action nodes if your camera is the child of some player object, as this will let the camera continue to follow that object normally while ensuring you get all the benefits of the Camera Action system at the same time.  
+
+One key feature of this node is configuring the limits of the camera. Enabling "Apply Limits" will show a bounding box in the editor viewport for how far the camera is able to travel in each direction. Super handy for preventing the camera going too far out in different locations.
+![Screenshot showing limits](https://github.com/Amethyst-szs/godot-camera-action/assets/62185604/988e2e2c-09e2-43fe-acc0-83943b201529)
+
+# Camera Action Follow Remote <a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/blob/main/addons/camera_action/icon/CameraActionFollowRemote.svg" align="right" height="160" width="160" ></a>
+*Inherits CameraActionFollow -> CameraActionSimple -> CameraAction*  
+
+A slight modification to the standard Camera Action Follow. When placing down this node, you'll receive a warning that you need to set a remote node. The node you select will be the target position of the camera while this action is active. This allows you to essentially re-parent your camera onto another node and track it as they move around the scene!
+
+# Camera Action Follow Focus <a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/blob/main/addons/camera_action/icon/CameraActionFollowFocus.svg" align="right" height="160" width="160" ></a>
+*Inherits CameraActionFollow -> CameraActionSimple -> CameraAction*  
+
+A modification of the standard Camera Action Follow. Similar to the follow remote type, you need to set a "focus" node here, as well as a midpoint number between 0 and 1. This will position the camera between the camera's parent and this focus node. Very useful for NPC talking, boss fights, or any other event where you want to frame two nodes in the camera at the same time.
+
+# Camera Action Line <a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/blob/main/addons/camera_action/icon/CameraActionLine.svg" align="right" height="160" width="160" ></a>
+*Inherits CameraActionSimple -> CameraAction*  
+
+Similar in concept to the follow action type, however it sticks to a specific line segment. The camera will follow its parent's position as close as it can but won't leave the line it has assigned. You can modify the angle of the line, as well as it's start and end distance. You can preview this line by looking in the editor viewport.  
+  
+The only other customizable setting in the line node is the "Ease Components". When transitioning into the action line, normally both the X and Y vector components of the camera are eased. However, since this action is only locking the X or Y component if the angle is 0° or 90°, this can cause an awkward looking transition as the camera slows down and speeds up. By setting the ease component, you can specify which axis of the camera's position should be eased when starting this action.
+
+![Screenshot of Camera Action Line](https://github.com/Amethyst-szs/godot-camera-action/assets/62185604/7e82ce71-8ab5-483e-be66-6fb991987551)
+
+# Camera Action Line Remote <a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/blob/main/addons/camera_action/icon/CameraActionLineRemote.svg" align="right" height="160" width="160" ></a>
+*Inherits CameraActionLine -> CameraActionSimple -> CameraAction*  
+
+A slight modification to Camera Action Line. When placing down this node, you'll receive a warning that you need to set a remote node. The node you select will be the target position of the camera while this action is active. This allows you to essentially re-parent your camera onto another node and track it as they move around the scene, while still sticking the camera onto a fixed line segment!
