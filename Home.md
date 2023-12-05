@@ -10,6 +10,7 @@ The backbone of this plugin is the new node, CameraAction! These serve as ways t
      - [Transitions](https://github.com/Amethyst-szs/godot-camera-action/wiki/Action-Types#transition)
      - [Debugging](https://github.com/Amethyst-szs/godot-camera-action/wiki/Action-Types#debugging)
      - [Methods](https://github.com/Amethyst-szs/godot-camera-action/wiki/Action-Types#methods)
+     - [Signals](https://github.com/Amethyst-szs/godot-camera-action/wiki/Action-Types#signals)
    - [Camera Action Simple](https://github.com/Amethyst-szs/godot-camera-action/wiki/Action-Types#camera-action-simple-)
    - [Camera Action Fixed](https://github.com/Amethyst-szs/godot-camera-action/wiki/Action-Types#camera-action-fixed-)
    - [Camera Action Follow](https://github.com/Amethyst-szs/godot-camera-action/wiki/Action-Types#camera-action-follow-)
