@@ -4,8 +4,7 @@ Camera Actions are the core of this plugin and the main way to animate and contr
 ![Screenshot of CameraAction node types](https://github.com/Amethyst-szs/godot-camera-action/assets/62185604/28056d73-6f36-4494-9271-4c0ff1bba344)  
 *Note: this screenshot was taken during early development, there may be changes or new nodes in your version not shown in this screenshot*  
   
-## Basics and Priority
-<a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/blob/main/addons/camera_action/icon/CameraAction.svg" align="right" height="250" width="250" ></a>
+## Basics and Priority <a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/blob/main/addons/camera_action/icon/CameraAction.svg" align="right" height="150" width="150" ></a>
 CameraAction cannot be used on its own, you need to use one of its many sub-types, however the concepts introduced here are important get down before going into the more complicated action nodes. Starting with, priority!  
   
 ![Screenshot of priority options in inspector](https://github.com/Amethyst-szs/godot-camera-action/assets/62185604/1e7fc52f-542c-4120-a211-ee2dc8c14ae8)
@@ -32,7 +31,7 @@ There are only two important methods to remember for CameraAction:
 `end()` which will disable your action and prevent it from applying to the camera
 
 # Camera Action Simple
-<a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/blob/main/addons/camera_action/icon/CameraActionSimple.svg" align="right" height="200" width="200" ></a>
+<a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/blob/main/addons/camera_action/icon/CameraActionSimple.svg" align="right" height="150" width="150" ></a>
 The most basic kind of CameraAction node that you can use on its own. Has no control over camera positioning, but can animate zoom, rotation, offset, and some optional overrides.  
   
 There's very little to note about the zoom and offset properties, but one note about the degrees/rotation property. You need to have "Ignore Rotation" on your Camera2D set to false so that the camera is actually allowed to rotate!  
@@ -40,5 +39,5 @@ There's very little to note about the zoom and offset properties, but one note a
 As for the optional overrides, these let you change the activeness and strength of the camera's position and rotation smoothing. By default, camera actions won't touch these values, but if you want you can change them for the specific action. Once this camera action ends, the position and rotation smoothing values will be restored to their original state before this action was triggered.
 
 # Camera Action Fixed
-<a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/blob/main/addons/camera_action/icon/CameraActionFixed.svg" align="right" height="200" width="200" ></a>
+<a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/blob/main/addons/camera_action/icon/CameraActionFixed.svg" align="right" height="150" width="150" ></a>
 Placeholder
