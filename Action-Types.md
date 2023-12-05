@@ -75,3 +75,10 @@ The only other customizable setting in the line node is the "Ease Components". W
 *Inherits CameraActionLine -> CameraActionSimple -> CameraAction*  
 
 A slight modification to Camera Action Line. When placing down this node, you'll receive a warning that you need to set a remote node. The node you select will be the target position of the camera while this action is active. This allows you to essentially re-parent your camera onto another node and track it as they move around the scene, while still sticking the camera onto a fixed line segment!
+
+# Camera Action Path <a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/blob/main/addons/camera_action/icon/CameraActionPath.svg" align="right" height="160" width="160" ></a>
+*Inherits CameraActionSimple -> CameraAction*  
+
+This action type must be a child of a PathFollow2D node! Functioning a lot like a follow type camera action, this allows the camera to follow a PathFollow2D node, allowing for easy camera animation using paths.  
+  
+The only additional configurable setting for this is if the camera should rotate along with the path.
