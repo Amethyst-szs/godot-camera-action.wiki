@@ -24,11 +24,17 @@ CameraActions all have transitions which can be found in the transition group in
 The last inspector section for the base CameraAction is the debugging options. Here you can toggle the visibility of the camera preview box, the limits for how far the camera can travel, and if these should be visible in game. Generally speaking, you won't need to modify these settings outside of hiding the camera preview box to make editing your scene easier. To visualize camera actions in game, it is recommended to enable `config_show_active_cam` in the manager autoload/singleton, more info in the [CameraActionManager docs](https://github.com/Amethyst-szs/godot-camera-action/wiki/Manager-Singleton)  
   
 ## Methods
-There are two public methods for CameraAction:  
+There are two public methods for controlling CameraAction, and a few others for checking its state:  
   
-`start()` will make your action start applying to the camera if it is highest priority. If it isn't highest priority, it will wait to be highest priority and then start. If another action is started with higher priority, it will override this action. If this higher priority action ends, this action will take control of the camera again automatically.  
+`start()`: Make your action start applying to the camera if it is highest priority. If it isn't highest priority, it will wait to be highest priority and then start. If another action is started with higher priority, it will override this action. If this higher priority action ends, this action will take control of the camera again automatically.  
   
-`end()` which will disable your action and prevent it from applying to the camera
+`end()`: Disable your action and prevent it from applying to the camera  
+  
+`is_enabled()`: Checks if this action is in the priority queue, transitioning, or controlling the camera  
+  
+`is_controlling_camera()`: Checks if this action is either transitioning or fully controlling the camera  
+  
+`is_in_priority_queue()`: Checks if the action is in the priority queue but not controlling the camera  
 
 # Camera Action Simple <a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/blob/main/addons/camera_action/icon/CameraActionSimple.svg" align="right" height="160" width="160" ></a>
 *Inherits CameraAction*  
