@@ -8,12 +8,14 @@ This node functions almost identically to the standard Area2D node built-in to G
   
 There are two additional parameters you can modify in this node through the inspector, `filter` and `allow_any`. The filter is the specific node you're looking for collisions with. If you want to allow any node to collide with the area, check the "Allow Any" box to permit this behavior. 
 
-When a body that matches the filter (or any body if `allow_any` is enabled) enters the area, the CameraAction will be enabled automatically! When that body leaves the area, the action will be stopped. Standard priority rules apply, [more info here](https://github.com/Amethyst-szs/godot-camera-action/wiki/Action-Types#basics-and-priority-)  
+When a area/body that matches the filter (or any area/body if `allow_any` is enabled) enters the area, the CameraAction will be enabled. When that node leaves the area, the action will be stopped. Standard priority rules apply, [more info here](https://github.com/Amethyst-szs/godot-camera-action/wiki/Action-Types#basics-and-priority-)  
 
 # Camera Action Switch <a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/blob/main/addons/camera_action/icon/CameraActionSwitcher.svg" align="right" height="160" width="160" ></a>
 *Inherits Node2D*  
 
-The Camera Action Switch serves the purpose of simplifying switching from one action to another. The switch only allows one of its attached actions to be on at a time, allowing simple toggling by index and name. By default, you can manually create a list of camera actions to include in the switch. You can also select it to be all CameraAction children of the node instead. This list can be modified at runtime if using the manual list instead of the children list, though there aren't too many cases you'd want to modify it at runtime anyways.  
+The Camera Action Switch serves the purpose of switching from one action to another. Imagine a line of switches that can be flipped by the index or the name of the switch. Only one of these switches can be pressed on at a time. Enabling a switch will disable any other enabled switches.
+  
+By default, you can manually create a list of camera actions to include in the switch. You can also automatically use all children of the node instead. This list can be modified at runtime if using the manual list instead of the children list.  
   
 To use this node you'll need three important methods:  
   
@@ -26,15 +28,15 @@ To use this node you'll need three important methods:
 # Camera Action Sequence <a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/blob/main/addons/camera_action/icon/CameraActionSequencer.svg" align="right" height="160" width="160" ></a>
 *Inherits CameraActionSwitch*  
 
-Transition between different camera actions in a specific order, useful for animations and cutscenes. Uses the same CameraAction list system as CameraActionSwitch.  
+Transition between different camera actions in a specific order, useful for animations and cutscenes. Uses the same list system as CameraActionSwitch.  
 
 There are four different looping modes for how the sequence should behave when reaching the end, detailed below:
- - **End:** the current action and become inactive until started again
+ - **End:** Become inactive until started again, disabling all of its camera actions
  - **Repeat:** Go back to the first action in the list and continue
  - **Ping-pong Once:** Go through the list forward and backward, ending after one full cycle
  - **Ping-pong:** Go through the list, bouncing back and fourth through the list
   
-You can also set if this sequence should automatically start and if it should automatically progress through the sequence at a specific interval. (If interval is 0 it won't automatically progress, this is the default behavior)  
+Sequence supports autostart, as well as automatic progression through the sequence by interval. (If interval is 0 it won't automatically progress, this is the default behavior)  
 
 To use this node in code you'll need a couple important methods:  
   
