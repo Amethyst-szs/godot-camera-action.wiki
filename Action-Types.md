@@ -36,6 +36,19 @@ There are two public methods for controlling CameraAction, and a few others for 
   
 `is_in_priority_queue()`: Checks if the action is in the priority queue but not controlling the camera  
 
+## Signals
+There are five different signals that get emitted by CameraAction nodes. Use these to help integrate your actions into your code!  
+  
+`signal action_enabled`: Fired when the action has its "start" method called, regardless of taking control of camera
+
+`signal action_transitioning`: Fired when the action starts its transition animation to take control of the camera
+
+`signal action_transition_finished`: Fired when the transition is finished and it is fully controlling the camera
+
+`signal action_paused`: Fired when the action is interrupted by another action of higher priority
+
+`signal action_ended`: Fired when the action is manually ended and fully deactivated
+
 # Camera Action Simple <a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/blob/main/addons/camera_action/icon/CameraActionSimple.svg" align="right" height="160" width="160" ></a>
 *Inherits CameraAction*  
   
