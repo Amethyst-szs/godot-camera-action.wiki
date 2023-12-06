@@ -23,4 +23,8 @@ The backbone of this plugin is the new node, CameraAction! These serve as ways t
    - [Camera Area 2D](https://github.com/Amethyst-szs/godot-camera-action/wiki/Action-Triggers#camera-area-2d-)
    - [Camera Action Switch](https://github.com/Amethyst-szs/godot-camera-action/wiki/Action-Triggers#camera-action-switch-)
    - [Camera Action Sequence](https://github.com/Amethyst-szs/godot-camera-action/wiki/Action-Triggers#camera-action-sequence-)
+ - [Camera Shake](https://github.com/Amethyst-szs/godot-camera-action/wiki/Camera-Shake)
+   - [Introduction](https://github.com/Amethyst-szs/godot-camera-action/wiki/Camera-Shake#introduction)
+   - [Methods](https://github.com/Amethyst-szs/godot-camera-action/wiki/Camera-Shake#methods)
+   - [Properties](https://github.com/Amethyst-szs/godot-camera-action/wiki/Camera-Shake#properties-)
  - [Manager Autoload](https://github.com/Amethyst-szs/godot-camera-action/wiki/Manager-Autoload)
