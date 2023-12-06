@@ -13,8 +13,8 @@ This plugin comes bundled with an autoload/singleton called `CameraActionManager
 # Signals
 The manager is also a global place for signals about camera updates, detailed below:  
   
-`signal action_started(action: CameraAction)`: Emitted when a new action is started, includes the activated action as a parameter
+`signal action_started(action: CameraAction)`: Emitted when a new action starts, includes the activated action as a parameter
   
-`signal action_ended(action: CameraAction)`: Emitted when the active action is ended, includes the now inactive action as a parameter
+`signal action_ended(action: CameraAction)`: Emitted when the active action ends, includes the now inactive action as a parameter
   
-`signal highest_priority_changed(priority: PriorityType)`: Emitted when the highest priority level is changed, either increasing or decreasing
+`signal highest_priority_changed(priority: PriorityType)`: Emitted when the highest priority level changes, either increasing or decreasing
