@@ -8,9 +8,9 @@ Interacting with camera shakes through your code only requires a couple methods:
   
 `start()`: Begins your camera shake and will play using whatever parameters are currently set.  
   
-`end()`: Ends your camera shake instantly with no easing applied. Useful to stop infinite duration shakes.  
+`end()`: Ends your camera shake instantly with no easing applied.  
   
-`end_ease()`: Will play the ease out section of your shake and then stop itself. Works even with infinite duration.  
+`end_ease()`: Will play the ease out section of your shake and then stop itself.  
   
 # Properties <a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/assets/62185604/1f78f843-1766-4b08-b26d-56e48052a366" align="right" height="593" width="200" ></a>
 
