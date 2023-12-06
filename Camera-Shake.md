@@ -1,4 +1,4 @@
-# Introduction 
+# Introduction <a href="url"><img src="https://github.com/Amethyst-szs/godot-camera-action/blob/main/addons/camera_action/icon/CameraShake.svg" align="right" height="150" width="150" ></a>
 This plugin includes an extra type of camera behavior separate from camera actions, the CameraShake node. It can be freely configured in the inspector or code, and then played in your application or game.  
   
 One important note about camera shake. This node is heavily integrated into the rest of CameraAction. You **cannot use camera shake if there is no CameraAction active** at that time, attempting to do so will have no effect and push a warning in your debugger.
