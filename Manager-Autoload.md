@@ -8,13 +8,13 @@ This plugin comes bundled with an autoload/singleton called `CameraActionManager
   
 `config_update_mode`: This controls if the CameraActions update the Camera2D's parameters during the regular `_process()` or `_physics_process()` function. Make sure this works for your game and camera to prevent jittery movement.  
   
-`config_override_cam`: By default, all CameraActions will target the active camera in their local viewport, however if you wish to manually specify a specific camera you can do that here.
+`config_override_cam`: By default, all CameraActions will target the active camera in the main viewport, however if you wish to manually specify a camera you can do that here.
 
 # Signals
-Another feature of the manager is having a global place to connect to for signals about camera updates, detailed below:  
+The manager is also a global place for signals about camera updates, detailed below:  
   
-`signal action_started(action: CameraAction)`: Emitted whenever the active action changes to a new action, includes the activated action as a parameter
+`signal action_started(action: CameraAction)`: Emitted whenever a new action is started, includes the activated action as a parameter
   
 `signal action_ended(action: CameraAction)`: Emitted whenever the active action is ended, includes the now inactive action as a parameter
   
-`signal highest_priority_changed(priority: PriorityType)`: Emitted when the highest priority level is changed, either from it increasing or decreasing
+`signal highest_priority_changed(priority: PriorityType)`: Emitted when the highest priority level is changed, either increasing or decreasing
