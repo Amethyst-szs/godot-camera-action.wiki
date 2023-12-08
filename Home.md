@@ -1,7 +1,8 @@
 # Godot Camera Action Docs
-*A tool for Godot for animating and controlling Camera2Ds*  
-  
-The backbone of this plugin is the new node, CameraAction! These serve as ways to animate and control behavior of your Camera2D in fast and powerful ways. There are many ways to interact with these actions and many many different kinds of actions, so take a look through the table of contents and get started!
+*A tool for animating and controlling Camera2Ds in Godot*
+
+The backbone of this plugin is the new node, CameraAction! These serve as fast and powerful ways to animate and control behavior of your Camera2Ds.
+There are many ways to interact with these actions and many many different kinds of actions, so take a look through the table of contents and get started!
 
 # Table of Contents
  - [Action Types](https://github.com/Amethyst-szs/godot-camera-action/wiki/Action-Types)
