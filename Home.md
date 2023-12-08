@@ -1,5 +1,5 @@
 # Godot Camera Action Docs
-*A tool for animating and controlling Camera2Ds in Godot*  
+***A tool for animating and controlling Camera2Ds in Godot***  
   
 ***
 *Documentation draft by Amethyst-szs, revisions by EvelynTSMG*  
